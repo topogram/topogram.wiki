@@ -1,0 +1,59 @@
+# Query syntax for Topogram UI
+
+### Query structure
+
+    selector [ command ] [ options ]
+
+ex. 
+* `John` `show`
+* `type:animals` `hide`
+* `dog likes bones` `set` `type:normal` 
+
+
+### Commands
+
+| Command | Description | Options |
+|------|------|------|
+| `create` | create a new node or edge | |
+| `show` | (default) show elements based on a selector | |
+| `hide` | hide elements based on a selector | |
+| `set` | set properties for a node or an edge | A comma-separated list of `key:value` |
+| `clear` | clear all previous selections | |
+
+### Properties and selectors
+
+A property/selector is described as `name:value`
+
+| Selector | Description | 
+|------|------|
+| `nodes` | get all nodes |
+| `edges` | get all edges |
+| `key:value` | get elements where key == value   |
+| `node:id` | get an edge by id |
+| `edge:id` | get an edge by id |
+| `nodes:key:value` | get all edges where key == value |
+| `edges:key:value` | get all edges where key == value |
+| `cyto:selector` | use a [cytoscape selector](http://js.cytoscape.org/#selectors) |
+
+
+### More queries examples
+
+* show nodes
+* show edges
+* georges likes dog
+* cat hates dog
+* dog likes cat
+* groups 
+* dog show
+* type:animals show 
+* cat to dog show
+* type:animal likes john
+* type:animal likes john hide
+* type:cats, name:"kitty"
+* clear / reset
+* cat set type:animals
+* cat set color:#FFFFFF longitude:1,23 latitude:1,23 starred:false
+* node:cat edges
+* node:type:animals edges
+* n:cat 
+* 
