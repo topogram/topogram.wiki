@@ -16,6 +16,7 @@ ex.
 | `show` | (default) show elements based on a selector | |
 | `hide` | hide elements based on a selector | |
 | `set` | set properties for a node or an edge | A comma-separated list of `key:value` |
+| `merge` | merge nodes together | A node |
 | `clear` | clear all previous selections | |
 
 ### Properties and selectors
