@@ -1,5 +1,3 @@
-# Query syntax for Topogram UI
-
 ### Query structure
 
     selector [ command ] [ options ]
