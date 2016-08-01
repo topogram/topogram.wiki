@@ -48,9 +48,9 @@ result: `i18n/en.json`
 ```json
 [
   {
-    id: "translated.component.label",
-    defaultMessage: "Hello World",
-    message: "Hello World"
+    "id": "translated.component.label",
+    "defaultMessage": "Hello World",
+    "message": "Hello World"
   }
 ]
 ```
@@ -60,9 +60,9 @@ result: `i18n/fr.json`
 ```json
 [
   {
-    id: "translated.component.label",
-    defaultMessage: "Hello World",
-    message: ""
+    "id": "translated.component.label",
+    "defaultMessage": "Hello World",
+    "message": ""
   }
 ]
 ```
@@ -74,9 +74,9 @@ Just update the `i18n/fr.json`
 ```json
 [
   {
-    id: "translated.component.label",
-    defaultMessage: "Hello World",
-    message: "Bonjour Monde"
+    "id": "translated.component.label",
+    "defaultMessage": "Hello World",
+    "message": "Bonjour Monde"
   }
 ]
 ```
