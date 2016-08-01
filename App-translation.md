@@ -4,8 +4,8 @@ We use [`react-intl`](https://github.com/yahoo/react-intl) to bring internationa
 
 * The default language is English
 * Write all your messages directly inside the React component using the `defineMessages` function
-* You collect all the messages into `i18n/**.json` file using the `npm run extract-intl` 
-* You handle the `i18n/**.json` to a translator that can directly feel in all the `message` blank fields.
+* Run the `npm run extract-intl` to collect all the messages into a `i18n/**.json` file 
+* Handle the `i18n/**.json` file to a translator
 
 ## Example
 
