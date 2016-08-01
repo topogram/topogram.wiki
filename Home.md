@@ -1,3 +1,3 @@
 Welcome to the topogram wiki!
 
-Read the [UI query syntax spec](../UI-query-syntax-spec)
+You will find here different info about the project and the code 
