@@ -27,7 +27,6 @@ A property/selector is described as `name:value`
 |------|------|
 | `nodes` | get all nodes |
 | `edges` | get all edges |
-| `key:value` | get elements where key == value   |
 | `node:id` | get an edge by id |
 | `edge:id` | get an edge by id |
 | `nodes:key:value` | get all edges where key == value |
